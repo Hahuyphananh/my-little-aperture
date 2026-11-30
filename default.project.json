@@ -1,0 +1,287 @@
+{
+  "name": "MyLittleAperture",
+  "tree": {
+    "$className": "DataModel",
+
+    "Workspace": {
+      "$className": "Workspace"
+    },
+
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "Technology": "Future",
+        "GlobalShadows": true
+      }
+    },
+
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Shared": {
+        "$path": "src/shared"
+      }
+    },
+
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+
+    "ServerStorage": {
+      "$className": "ServerStorage",
+      "Assets": {
+        "$className": "Folder",
+        "Terrain": { "$className": "Folder" },
+        "Buildings": { "$className": "Folder" },
+        "Creatures": { "$className": "Folder" },
+        "Species": { "$className": "Folder" }
+      }
+    },
+
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "$properties": {
+        "CharacterWalkSpeed": 16
+      },
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "Client": {
+          "$path": "src/client"
+        }
+      }
+    },
+
+    "StarterGui": {
+      "$className": "StarterGui",
+      "GameInterface": {
+        "$className": "ScreenGui",
+        "$properties": {
+          "ResetOnSpawn": false,
+          "IgnoreGuiInset": false,
+          "ZIndexBehavior": "Sibling",
+          "DisplayOrder": 10
+        },
+
+        "Loading": {
+          "$className": "Frame",
+          "$properties": {
+            "Size": { "UDim2": [[1, 0], [1, 0]] },
+            "BackgroundColor3": [0.043, 0.047, 0.063],
+            "BorderSizePixel": 0,
+            "Visible": true
+          },
+          "Vignette": {
+            "$className": "Frame",
+            "$properties": {
+              "AnchorPoint": [0.5, 0.5],
+              "Position": { "UDim2": [[0.5, 0], [0.5, 0]] },
+              "Size": { "UDim2": [[0, 420], [0, 220]] },
+              "BackgroundTransparency": 1
+            },
+            "Title": {
+              "$className": "TextLabel",
+              "$properties": {
+                "Size": { "UDim2": [[1, 0], [0, 44]] },
+                "BackgroundTransparency": 1,
+                "Font": "GothamBold",
+                "Text": "MY LITTLE APERTURE",
+                "TextSize": 28,
+                "TextColor3": [0.906, 0.898, 0.847],
+                "TextXAlignment": "Center"
+              }
+            },
+            "Status": {
+              "$className": "TextLabel",
+              "$properties": {
+                "Position": { "UDim2": [[0, 0], [0, 56]] },
+                "Size": { "UDim2": [[1, 0], [0, 24]] },
+                "BackgroundTransparency": 1,
+                "Font": "Gotham",
+                "Text": "Connecting…",
+                "TextSize": 15,
+                "TextColor3": [0.569, 0.596, 0.647],
+                "TextXAlignment": "Center"
+              }
+            },
+            "Bar": {
+              "$className": "Frame",
+              "$properties": {
+                "AnchorPoint": [0.5, 0],
+                "Position": { "UDim2": [[0.5, 0], [0, 104]] },
+                "Size": { "UDim2": [[0, 220], [0, 3]] },
+                "BackgroundColor3": [0.161, 0.176, 0.22],
+                "BorderSizePixel": 0
+              },
+              "Fill": {
+                "$className": "Frame",
+                "$properties": {
+                  "Size": { "UDim2": [[0.15, 0], [1, 0]] },
+                  "BackgroundColor3": [0.478, 0.749, 0.647],
+                  "BorderSizePixel": 0
+                }
+              }
+            }
+          }
+        },
+
+        "Main": {
+          "$className": "Frame",
+          "$properties": {
+            "Size": { "UDim2": [[1, 0], [1, 0]] },
+            "BackgroundTransparency": 1,
+            "Visible": false
+          },
+
+          "Header": {
+            "$className": "Frame",
+            "$properties": {
+              "Size": { "UDim2": [[1, 0], [0, 56]] },
+              "BackgroundColor3": [0.075, 0.082, 0.106],
+              "BackgroundTransparency": 0.15,
+              "BorderSizePixel": 0
+            },
+            "Title": {
+              "$className": "TextLabel",
+              "$properties": {
+                "Position": { "UDim2": [[0, 20], [0, 0]] },
+                "Size": { "UDim2": [[0, 280], [1, 0]] },
+                "BackgroundTransparency": 1,
+                "Font": "GothamBold",
+                "Text": "MY LITTLE APERTURE",
+                "TextSize": 17,
+                "TextColor3": [0.906, 0.898, 0.847],
+                "TextXAlignment": "Left"
+              }
+            },
+            "Currency": {
+              "$className": "TextLabel",
+              "$properties": {
+                "AnchorPoint": [1, 0],
+                "Position": { "UDim2": [[1, -20], [0, 0]] },
+                "Size": { "UDim2": [[0, 260], [1, 0]] },
+                "BackgroundTransparency": 1,
+                "Font": "GothamBold",
+                "Text": "—",
+                "TextSize": 15,
+                "TextColor3": [0.478, 0.749, 0.647],
+                "TextXAlignment": "Right"
+              }
+            }
+          },
+
+          "Content": {
+            "$className": "Frame",
+            "$properties": {
+              "Position": { "UDim2": [[0, 0], [0, 72]] },
+              "Size": { "UDim2": [[1, 0], [1, -136]] },
+              "BackgroundTransparency": 1
+            },
+            "ProfilePanel": {
+              "$className": "Frame",
+              "$properties": {
+                "Position": { "UDim2": [[0, 20], [0, 0]] },
+                "Size": { "UDim2": [[0, 300], [0, 210]] },
+                "BackgroundColor3": [0.075, 0.082, 0.106],
+                "BackgroundTransparency": 0.2,
+                "BorderSizePixel": 0
+              },
+              "Heading": {
+                "$className": "TextLabel",
+                "$properties": {
+                  "Position": { "UDim2": [[0, 16], [0, 12]] },
+                  "Size": { "UDim2": [[1, -32], [0, 26]] },
+                  "BackgroundTransparency": 1,
+                  "Font": "GothamBold",
+                  "Text": "CULTIVATOR",
+                  "TextSize": 13,
+                  "TextColor3": [0.478, 0.749, 0.647],
+                  "TextXAlignment": "Left"
+                }
+              },
+              "Body": {
+                "$className": "TextLabel",
+                "$properties": {
+                  "Position": { "UDim2": [[0, 16], [0, 48]] },
+                  "Size": { "UDim2": [[1, -32], [1, -60]] },
+                  "BackgroundTransparency": 1,
+                  "Font": "Gotham",
+                  "Text": "—",
+                  "TextSize": 15,
+                  "TextColor3": [0.812, 0.827, 0.859],
+                  "TextXAlignment": "Left",
+                  "TextYAlignment": "Top",
+                  "TextWrapped": true
+                }
+              }
+            },
+            "LandPanel": {
+              "$className": "Frame",
+              "$properties": {
+                "Position": { "UDim2": [[0, 336], [0, 0]] },
+                "Size": { "UDim2": [[0, 300], [0, 210]] },
+                "BackgroundColor3": [0.075, 0.082, 0.106],
+                "BackgroundTransparency": 0.2,
+                "BorderSizePixel": 0
+              },
+              "Heading": {
+                "$className": "TextLabel",
+                "$properties": {
+                  "Position": { "UDim2": [[0, 16], [0, 12]] },
+                  "Size": { "UDim2": [[1, -32], [0, 26]] },
+                  "BackgroundTransparency": 1,
+                  "Font": "GothamBold",
+                  "Text": "BLESSED LAND",
+                  "TextSize": 13,
+                  "TextColor3": [0.478, 0.749, 0.647],
+                  "TextXAlignment": "Left"
+                }
+              },
+              "Body": {
+                "$className": "TextLabel",
+                "$properties": {
+                  "Position": { "UDim2": [[0, 16], [0, 48]] },
+                  "Size": { "UDim2": [[1, -32], [1, -60]] },
+                  "BackgroundTransparency": 1,
+                  "Font": "Gotham",
+                  "Text": "—",
+                  "TextSize": 15,
+                  "TextColor3": [0.812, 0.827, 0.859],
+                  "TextXAlignment": "Left",
+                  "TextYAlignment": "Top",
+                  "TextWrapped": true
+                }
+              }
+            }
+          },
+
+          "Footer": {
+            "$className": "Frame",
+            "$properties": {
+              "AnchorPoint": [0, 1],
+              "Position": { "UDim2": [[0, 0], [1, -40]] },
+              "Size": { "UDim2": [[1, 0], [0, 40]] },
+              "BackgroundColor3": [0.043, 0.047, 0.063],
+              "BackgroundTransparency": 0.35,
+              "BorderSizePixel": 0
+            },
+            "Status": {
+              "$className": "TextLabel",
+              "$properties": {
+                "Position": { "UDim2": [[0, 20], [0, 0]] },
+                "Size": { "UDim2": [[1, -40], [1, 0]] },
+                "BackgroundTransparency": 1,
+                "Font": "Gotham",
+                "Text": "Ready",
+                "TextSize": 13,
+                "TextColor3": [0.478, 0.518, 0.588],
+                "TextXAlignment": "Left"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
