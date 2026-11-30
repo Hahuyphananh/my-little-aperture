@@ -24,6 +24,12 @@ src/client/             Main + Controllers                         -> StarterPla
 3. Plugins → Rojo → Connect (localhost:34872).
 4. Edit files here; Studio updates live.
 
+`rojo plugin install` has already been run, so the plugin is present at
+`%LOCALAPPDATA%\Roblox\Plugins\RojoManagedPlugin.rbxm`.
+
+Sync is one-way: files here push into Studio. Edits made inside Studio are not
+written back, so the repo stays the source of truth.
+
 ### Building
 
 Use `.rbxlx`, not `.rbxl` — the Rojo 7.7.1 Windows binary writes a malformed tail
